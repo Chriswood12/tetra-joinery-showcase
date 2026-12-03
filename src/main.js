@@ -15,11 +15,6 @@ function escapeHtml(str) {
     .replaceAll("'", '&#39;');
 }
 
-function todo(str) {
-  const escaped = escapeHtml(str);
-  return escaped.replace(/\[([^\]]+)\]/g, '<span class="todo">[$1]</span>');
-}
-
 function buildGalleryItems() {
   const finishedItems = PROJECT.finished.images
     .filter((img) => Boolean(img.src))
@@ -195,7 +190,7 @@ function renderApp() {
 
           <div class="about-grid reveal">
             <div class="about-prose">
-              ${PROJECT.about.paragraphs.map((p) => `<p>${todo(p)}</p>`).join('')}
+              ${PROJECT.about.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
               <p class="inspiration-line">
                 Inspiration:
                 <a
@@ -214,7 +209,7 @@ function renderApp() {
                   (fact) => `
                 <div class="fact-row">
                   <dt>${escapeHtml(fact.label)}</dt>
-                  <dd>${todo(fact.value)}</dd>
+                  <dd>${escapeHtml(fact.value)}</dd>
                 </div>
               `
                 )
@@ -351,7 +346,7 @@ function renderApp() {
                 : ''
             }
             <div class="maker-copy">
-              <p>${todo(PROJECT.credits.text)}</p>
+              <p>${escapeHtml(PROJECT.credits.text)}</p>
             </div>
           </div>
         </div>
@@ -427,7 +422,7 @@ function renderApp() {
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <p>${escapeHtml(PROJECT.title)} · ${escapeHtml(PROJECT.maker)} · ${todo(PROJECT.school)} · ${escapeHtml(PROJECT.year)}</p>
+        <p>${escapeHtml(PROJECT.title)} · ${escapeHtml(PROJECT.projectName)} · ${escapeHtml(PROJECT.maker)} · ${escapeHtml(PROJECT.year)}</p>
         <p>
           Inspireret af ${escapeHtml(PROJECT.inspiration.designer)} ·
           <a

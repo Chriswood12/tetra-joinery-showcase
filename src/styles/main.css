@@ -116,16 +116,6 @@ a {
   margin-bottom: clamp(2.25rem, 4.5vw, 3.5rem);
 }
 
-/* Tydelig men rolig markering af [pladsholdere] */
-.todo {
-  display: inline;
-  padding: 0.05em 0.35em;
-  border-bottom: 1px dashed var(--accent-oak);
-  background-color: hsla(30, 44%, 43%, 0.09);
-  color: var(--ink-primary);
-  border-radius: var(--radius-xs);
-}
-
 /* Scroll-reveal */
 .reveal {
   opacity: 0;
@@ -928,12 +918,6 @@ a {
 
 .footer-inner p {
   margin: 0;
-}
-
-.site-footer .todo {
-  color: var(--ink-light);
-  border-bottom-color: var(--accent-bronze);
-  background-color: hsla(33, 33%, 57%, 0.16);
 }
 
 .site-footer a {

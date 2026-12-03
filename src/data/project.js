@@ -1,10 +1,7 @@
 /**
  * Sofabord — Projektdata og tekster
  * ---------------------------------------------------------------------------
- * Her kan du redigere alle tekster, fakta og billedpladser på siden.
- *
- * Tekst i [kantede parenteser] er pladsholdere, som er markeret tydeligt på
- * hjemmesiden, så du nemt kan finde og udskifte dem med de rigtige oplysninger.
+ * Her kan du redigere tekster, fakta og billedpladser på siden.
  *
  * Sådan tilføjer du billeder af det færdige bord:
  * 1. Læg billederne i mappen `public/media/faerdig/` (fx `01.jpg`, `02.jpg`).
@@ -15,9 +12,9 @@
  */
 export const PROJECT = {
   title: 'Sofabord',
-  subtitle: 'I eg og linoleum med fire udtræksbakker',
-  maker: 'Christopher Wood',
-  school: '[Skolens navn]',
+  projectName: '3xR',
+  subtitle: 'Eg og linoleum · fire udtræksbakker',
+  maker: 'Christopher & Jonas',
   year: '2026',
   inspiration: {
     designer: 'Bernard Vuarnesson',
@@ -25,8 +22,8 @@ export const PROJECT = {
     url: 'https://sculpturesjeux.com/en/product/catalogue/tetra/',
   },
   hero: {
-    eyebrow: 'Snedkerprojekt · 2026',
-    lead: 'Et lavt, kvadratisk sofabord i europæisk hvideg med fire bakker i linoleum, der kan trækkes ud til hver sin side.',
+    eyebrow: '3xR · 2026',
+    lead: 'Et kvadratisk sofabord på 585 × 585 × 310 mm i europæisk hvideg med fire bakker i linoleum, bygget under projektet 3xR.',
     image: {
       // Sæt til fx './media/faerdig/01.jpg', når billedet af det færdige bord er klar
       src: '',
@@ -37,58 +34,58 @@ export const PROJECT = {
   about: {
     heading: 'Om projektet',
     paragraphs: [
-      'Sofabordet er lavt og kvadratisk, og under bordpladen gemmer sig fire bakker. Når de trækkes ud, bliver bordet større – og når de skubbes ind igen, står det som en enkel, lukket kube.',
-      'Bordet er bygget som [skoleprojekt / svendeprøve] på [skolens navn]. Udgangspunktet er et klassisk design af Bernard Vuarnesson for Sculptures Jeux fra 1970’erne, som jeg har fortolket med mine egne materialer og samlinger.',
+      'Et lavt, kvadratisk sofabord, hvor fire bakker gemmer sig under bordpladen og kan trækkes ud til hver sin side.',
+      'Projektet 3xR står for Reduce, Reuse, Recycle – blandt andet er linoleummen et restparti, og vi har bygget bordet i massiv europæisk hvideg behandlet med bivoks. Udgangspunktet er Bernard Vuarnessons klassiske konstruktion for Sculptures Jeux, fortolket med vores egne materialer og samlinger.',
     ],
     facts: [
+      { label: 'Projekt', value: '3xR — Reduce, Reuse, Recycle' },
+      { label: 'Udført af', value: 'Christopher & Jonas' },
+      { label: 'Mål', value: '585 × 585 × 310 mm' },
       { label: 'Materialer', value: 'Europæisk hvideg, MDF og linoleum' },
-      { label: 'Mål', value: '[B × D × H cm]' },
-      { label: 'Samlinger', value: '[fx dyvler, dominoer, fer og not]' },
-      { label: 'Overflade', value: '[fx hårdvoksolie]' },
-      { label: 'Tidsforbrug', value: '[antal timer]' },
+      { label: 'Samlinger', value: 'Dyvler, domino samt not og fals i bakkerne' },
+      { label: 'Overflade', value: 'Bivoks' },
+      { label: 'Tidsforbrug', value: '8 dage' },
       { label: 'Materialepris', value: '854,61 kr.' },
-      { label: 'Udført af', value: 'Christopher Wood' },
-      { label: 'Skole', value: '[Skolens navn]' },
     ],
   },
   model: {
     heading: 'Sådan virker bakkerne',
-    intro: 'Fire bakker i hver sit lag – hver bakke trækkes ud til sin egen side.',
+    intro: 'Fire bakker i hver sit lag – én til hver side.',
   },
   process: {
-    heading: 'Fra emne til bord',
-    intro: 'Et udpluk af de vigtigste trin undervejs på værkstedet.',
+    heading: 'Processen',
+    intro: 'Fra rå hvideg til fire færdige udtræksbakker.',
     chapters: [
       {
         title: 'Emner og samlinger',
         mediaId: 'emner',
-        text: 'Rammeemnerne er høvlet, profileret og fræset til samlinger, før noget bliver limet.',
-      },
-      {
-        title: 'Limning af stellet',
-        mediaId: 'limning',
-        text: 'Stellet limes op i tvinger. Alt skal være i vinkel – ellers kan bakkerne ikke glide.',
-      },
-      {
-        title: 'Prøvesamling',
-        mediaId: 'proevesamling',
-        text: 'Bordplade og bakkerammer prøves sammen, så proportioner og udtræk kan tjekkes.',
-      },
-      {
-        title: 'Fire bakker',
-        mediaId: 'bakker',
-        text: 'Hver af de fire bakker får en ramme i eg med et felt i linoleum.',
+        text: 'Vi høvlede og profilerede rammeemnerne i hvideg og fræsede huller til dyvler og dominoer.',
       },
       {
         title: 'Overfladebehandling',
         mediaId: 'overflade',
-        text: 'Til sidst får listerne overfladebehandling, før bordet samles endeligt.',
+        text: 'Inden samling behandlede vi emnerne med bivoks og dækkede limfladerne af med tape.',
+      },
+      {
+        title: 'Prøvesamling',
+        mediaId: 'proevesamling',
+        text: 'Vi prøvesamlede stel, bordplade og bakkerammer for at tjekke mål, pasform og udtræk.',
+      },
+      {
+        title: 'Limning af stellet',
+        mediaId: 'limning',
+        text: 'Stellet blev limet op i tvinger, så alle fire lag sad helt i vinkel.',
+      },
+      {
+        title: 'Fire bakker',
+        mediaId: 'bakker',
+        text: 'Vi samlede de fire bakker med not og fals i egetræsrammerne og plader beklædt med restparti-linoleum.',
       },
     ],
   },
   finished: {
     heading: 'Det færdige bord',
-    text: 'Bordet samlet – med bakkerne skubbet ind og trukket ud.',
+    text: 'Det færdige sofabord – lukket og med bakkerne trukket ud.',
     // Læg billeder i public/media/faerdig/ og udfyld src (fx './media/faerdig/01.jpg')
     images: [
       { src: '', alt: 'Det færdige sofabord', caption: '' },
@@ -98,7 +95,7 @@ export const PROJECT = {
   },
   prices: {
     heading: 'Materialer og pris',
-    intro: 'Opdateret prisoversigt over materialerne til bordet.',
+    intro: 'Opdateret prisoversigt over materialerne.',
     columns: [
       'Delemne',
       'Skæremål (antal × L × B × T)',
@@ -177,6 +174,6 @@ export const PROJECT = {
   credits: {
     heading: 'Bag projektet',
     mediaId: 'limning-thumbs',
-    text: 'Bordet er lavet af Christopher Wood, [elev/lærling] på [skolens navn]. Tak til [lærer / værksted] for vejledning undervejs.',
+    text: 'Sofabordet er bygget af Christopher og Jonas på 8 dage under projektet 3xR – med fokus på enkelt snedkerhåndværk, holdbare materialer og brug af restparti-linoleum.',
   },
 };
