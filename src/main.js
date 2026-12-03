@@ -36,6 +36,34 @@ function findGalleryIndexBySrc(src) {
   return ALL_GALLERY_ITEMS.findIndex((item) => item.src === src);
 }
 
+function renderChapterMediaItem(media, title) {
+  if (media.type === 'video') {
+    return `
+      <button
+        type="button"
+        class="media-trigger chapter-frame chapter-frame--video"
+        data-open-src="${escapeHtml(media.src)}"
+        aria-label="Afspil video: ${escapeHtml(media.caption || title)}"
+      >
+        <video src="${escapeHtml(media.src)}#t=0.1" muted playsinline preload="metadata"></video>
+        <span class="video-play-badge" aria-hidden="true">&#9654;</span>
+        <span class="video-tag">Video</span>
+      </button>
+    `;
+  }
+
+  return `
+    <button
+      type="button"
+      class="media-trigger chapter-frame"
+      data-open-src="${escapeHtml(media.src)}"
+      aria-label="Åbn billede: ${escapeHtml(media.caption || title)}"
+    >
+      <img src="${escapeHtml(media.src)}" alt="${escapeHtml(media.alt)}" loading="lazy" />
+    </button>
+  `;
+}
+
 function renderPriceSection() {
   const { prices } = PROJECT;
   const cols = prices.columns;
@@ -244,21 +272,15 @@ function renderApp() {
           <div class="chapters-list">
             ${PROJECT.process.chapters
               .map((chapter, idx) => {
-                const media = MEDIA_BY_ID.get(chapter.mediaId);
-                if (!media) return '';
+                const ids = chapter.mediaIds || [chapter.mediaId];
+                const items = ids.map((id) => MEDIA_BY_ID.get(id)).filter(Boolean);
+                if (!items.length) return '';
                 const num = String(idx + 1).padStart(2, '0');
                 const isReversed = idx % 2 === 1;
                 return `
                   <article class="chapter-row ${isReversed ? 'chapter-row--reversed' : ''} reveal">
-                    <div class="chapter-media">
-                      <button
-                        type="button"
-                        class="media-trigger chapter-frame"
-                        data-open-src="${escapeHtml(media.src)}"
-                        aria-label="Åbn billede: ${escapeHtml(chapter.title)}"
-                      >
-                        <img src="${escapeHtml(media.src)}" alt="${escapeHtml(media.alt)}" loading="lazy" />
-                      </button>
+                    <div class="chapter-media ${items.length > 1 ? 'chapter-media--pair' : ''}">
+                      ${items.map((media) => renderChapterMediaItem(media, chapter.title)).join('')}
                     </div>
                     <div class="chapter-copy">
                       <span class="chapter-num">${num}</span>
