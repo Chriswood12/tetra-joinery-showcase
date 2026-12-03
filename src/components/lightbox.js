@@ -29,7 +29,7 @@ export function createLightbox() {
 
       <div class="lightbox-media-wrap">
         <img id="lightbox-img" class="lightbox-media" src="" alt="" hidden />
-        <video id="lightbox-video" class="lightbox-media" controls autoplay playsinline hidden></video>
+        <video id="lightbox-video" class="lightbox-media" controls autoplay muted playsinline hidden></video>
       </div>
 
       <button type="button" id="lightbox-next" class="lightbox-nav lightbox-nav--next" aria-label="Næste">
@@ -78,6 +78,8 @@ export function createLightbox() {
     if (item.type === 'video') {
       imgEl.removeAttribute('src');
       videoEl.src = item.src;
+      videoEl.muted = true;
+      videoEl.volume = 0;
       videoEl.hidden = false;
       const playPromise = videoEl.play();
       if (playPromise && typeof playPromise.catch === 'function') {
