@@ -16,8 +16,9 @@ function escapeHtml(str) {
 }
 
 function buildGalleryItems() {
+  const mediaSrcs = new Set(MEDIA.map((m) => m.src));
   const finishedItems = PROJECT.finished.images
-    .filter((img) => Boolean(img.src))
+    .filter((img) => Boolean(img.src) && !mediaSrcs.has(img.src))
     .map((img, i) => ({
       id: `faerdig-${i + 1}`,
       type: 'image',

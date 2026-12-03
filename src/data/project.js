@@ -95,12 +95,24 @@ export const PROJECT = {
   },
   finished: {
     heading: 'Det færdige bord',
-    text: 'Det færdige sofabord – lukket og med bakkerne trukket ud.',
-    // Læg billeder i public/media/faerdig/ og udfyld src (fx './media/faerdig/01.jpg')
+    text: 'Sofabordet samlet – lukket, med udtræk og i detalje.',
+    // Udskift med endelige billeder fra public/media/faerdig/ (fx './media/faerdig/01.jpg'), når de er klar
     images: [
-      { src: '', alt: 'Det færdige sofabord', caption: '' },
-      { src: '', alt: 'Det færdige sofabord med bakkerne trukket ud', caption: '' },
-      { src: '', alt: 'Detalje af det færdige sofabord', caption: '' },
+      {
+        src: './media/billeder/18-stel-og-topplade-3.jpg',
+        alt: 'Det samlede sofabord i europæisk hvideg',
+        caption: 'Samlet stel og stavlimet topplade',
+      },
+      {
+        src: './media/billeder/04-proevesamling.jpg',
+        alt: 'Sofabordet med bakkerammer trukket ud',
+        caption: 'Med bakkerammer trukket ud',
+      },
+      {
+        src: './media/billeder/19-hjoernedetalje.jpg',
+        alt: 'Hjørnedetalje af det samlede sofabord',
+        caption: 'Hjørnedetalje med endetræ og pløjninger',
+      },
     ],
   },
   prices: {
