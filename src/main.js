@@ -267,7 +267,11 @@ function renderApp() {
           <div class="section-head reveal">
             <span class="section-label">03</span>
             <h2 class="section-heading">${escapeHtml(PROJECT.process.heading)}</h2>
-            <p class="section-intro">${escapeHtml(PROJECT.process.intro)}</p>
+            ${
+              PROJECT.process.intro
+                ? `<p class="section-intro">${escapeHtml(PROJECT.process.intro)}</p>`
+                : ''
+            }
           </div>
 
           <div class="chapters-list">

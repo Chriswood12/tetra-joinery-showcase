@@ -54,7 +54,7 @@ export const PROJECT = {
   },
   process: {
     heading: 'Processen',
-    intro: 'Fra rå hvideg til fire færdige udtræksbakker.',
+    intro: '',
     chapters: [
       {
         title: 'Limning af siderne',
