@@ -175,8 +175,8 @@ export const MEDIA = [
     id: 'video-05',
     type: 'video',
     src: './media/video/video-05.mp4',
-    alt: 'Video af fræsning på maskine i værkstedet',
-    caption: 'Fræsning på værkstedet',
+    alt: 'Video af bakkeplader i CNC-fræser',
+    caption: 'Plader i CNC',
   },
   {
     id: 'video-04',
