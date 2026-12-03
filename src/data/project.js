@@ -27,7 +27,7 @@ export const PROJECT = {
     image: {
       // Sæt til fx './media/faerdig/01.jpg', når billedet af det færdige bord er klar
       src: '',
-      fallbackSrc: './media/billeder/02-limning-af-stel.jpg',
+      fallbackSrc: './media/billeder/18-stel-og-topplade-3.jpg',
       alt: 'Sofabordet',
     },
   },
@@ -56,6 +56,11 @@ export const PROJECT = {
     heading: 'Processen',
     intro: 'Fra rå hvideg til fire færdige udtræksbakker.',
     chapters: [
+      {
+        title: 'Stavlimning af toppladen',
+        mediaId: 'stavlimning-emner',
+        text: 'Vi lagde ti stave i europæisk hvideg op og stavlimede dem i tvinger til en massiv topplade.',
+      },
       {
         title: 'Emner og samlinger',
         mediaId: 'emner',

@@ -4,6 +4,41 @@
  */
 export const MEDIA = [
   {
+    id: 'stavlimning-emner',
+    type: 'image',
+    src: './media/billeder/10-stavlimning-emner.jpg',
+    alt: 'Ti stave i europæisk hvideg lagt op i tvinger til stavlimning af toppladen',
+    caption: 'Ti stave i europæisk hvideg klar til stavlimning af toppladen',
+  },
+  {
+    id: 'stavlimning-tvinger',
+    type: 'image',
+    src: './media/billeder/11-stavlimning-tvinger.jpg',
+    alt: 'Toppladen i hvideg spændes op i tvinger på værkstedsbordet',
+    caption: 'Toppladen spændes op i tvinger',
+  },
+  {
+    id: 'glidespor-profil',
+    type: 'image',
+    src: './media/billeder/12-glidespor-profil.jpg',
+    alt: 'Vange i hvideg med fræset glidespor i fuld længde',
+    caption: 'Fræset glidespor i fuld længde på vangerne',
+  },
+  {
+    id: 'vange-dyvelhul-1',
+    type: 'image',
+    src: './media/billeder/13-vange-dyvelhul-1.jpg',
+    alt: 'Nærbillede af glidespor og dyvelhul i en vange i hvideg',
+    caption: 'Detalje af glidespor og dyvelhul i vange',
+  },
+  {
+    id: 'vange-dyvelhul-2',
+    type: 'image',
+    src: './media/billeder/14-vange-dyvelhul-2.jpg',
+    alt: 'Profil af glidespor og dyvelhul set fra endetræet på en vange',
+    caption: 'Profil og dyvelhul set fra endetræet',
+  },
+  {
     id: 'emner',
     type: 'image',
     src: './media/billeder/01-emner-og-samlinger.jpg',
@@ -18,11 +53,53 @@ export const MEDIA = [
     caption: 'Overfladebehandling med bivoks',
   },
   {
+    id: 'proevesamling-stel',
+    type: 'image',
+    src: './media/billeder/15-proevesamling-stel.jpg',
+    alt: 'Stel og topplade prøvesamlet på værkstedsvognen',
+    caption: 'Prøvesamling af stel og topplade på værkstedsvognen',
+  },
+  {
     id: 'proevesamling',
     type: 'image',
     src: './media/billeder/04-proevesamling.jpg',
     alt: 'Stellet prøvesamlet med bordplade og bakkerammer trukket ud til to sider',
     caption: 'Bordplade og bakkerammer prøvesamlet',
+  },
+  {
+    id: 'stel-og-topplade-1',
+    type: 'image',
+    src: './media/billeder/16-stel-og-topplade-1.jpg',
+    alt: 'Stel og stavlimet topplade samlet på værkstedet',
+    caption: 'Stel og topplade samlet på værkstedet',
+  },
+  {
+    id: 'stel-og-topplade-2',
+    type: 'image',
+    src: './media/billeder/17-stel-og-topplade-2.jpg',
+    alt: 'De fire lag i europæisk hvideg med toppladen lagt på',
+    caption: 'De fire lag i hvideg med toppladen lagt på',
+  },
+  {
+    id: 'stel-og-topplade-3',
+    type: 'image',
+    src: './media/billeder/18-stel-og-topplade-3.jpg',
+    alt: 'Kuben i europæisk hvideg med stavlimet topplade og fire åbne lag',
+    caption: 'Kuben tager form – stavlimet topplade og fire åbne lag',
+  },
+  {
+    id: 'hjoernedetalje',
+    type: 'image',
+    src: './media/billeder/19-hjoernedetalje.jpg',
+    alt: 'Hjørnedetalje af stellet med synligt endetræ og glidespor',
+    caption: 'Hjørnedetalje med synligt endetræ og glidespor',
+  },
+  {
+    id: 'stel-og-topplade-4',
+    type: 'image',
+    src: './media/billeder/20-stel-og-topplade-4.jpg',
+    alt: 'Stellet og den stavlimede topplade set fra modsatte hjørne',
+    caption: 'Stellet og toppladen set fra modsatte hjørne',
   },
   {
     id: 'limning',
@@ -107,5 +184,12 @@ export const MEDIA = [
     src: './media/video/video-08.mp4',
     alt: 'Video 6 fra værkstedet',
     caption: 'Fra værkstedet · video 6',
+  },
+  {
+    id: 'video-09',
+    type: 'video',
+    src: './media/video/video-09.mp4',
+    alt: 'Video 7 fra værkstedet',
+    caption: 'Fra værkstedet · video 7',
   },
 ];
