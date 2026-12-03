@@ -67,9 +67,9 @@ export const PROJECT = {
         text: 'Inden bakkerne overhovedet blev lavet, fræsede vi pløjningerne i hele sidernes længde, så bakkerne senere kan glide i dem.',
       },
       {
-        title: 'De færdige sider',
+        title: 'Bakkesiderne',
         mediaIds: ['emner'],
-        text: 'De færdige sider med fræsede spor samt huller til dyvler og dominoer.',
+        text: 'Bakkesiderne i hvideg med fræset glidespor, not til pladerne og dominohuller til samlingerne.',
       },
       {
         title: 'Prøvesamling',

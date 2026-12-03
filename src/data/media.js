@@ -42,8 +42,8 @@ export const MEDIA = [
     id: 'emner',
     type: 'image',
     src: './media/billeder/01-emner-og-samlinger.jpg',
-    alt: 'De færdige sider i eg med fræsede spor og huller til samlinger',
-    caption: 'De færdige sider med glidespor og dominohuller',
+    alt: 'Bakkesider i eg med fræset glidespor, not og dominohuller',
+    caption: 'Bakkesiderne med glidespor, not og dominohuller',
   },
   {
     id: 'proevesamling-stel',
