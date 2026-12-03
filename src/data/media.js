@@ -168,8 +168,8 @@ export const MEDIA = [
     id: 'video-03',
     type: 'video',
     src: './media/video/video-03.mp4',
-    alt: 'Video af tilpasning af toppladen på værkstedet',
-    caption: 'Tilpasning af toppladen',
+    alt: 'Video af fræsning af 2 mm fas på toppladen',
+    caption: 'Fræsning af 2 mm fas på toppladen',
   },
   {
     id: 'video-05',
