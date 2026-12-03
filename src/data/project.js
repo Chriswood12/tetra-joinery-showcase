@@ -44,7 +44,7 @@ export const PROJECT = {
       { label: 'Materialer', value: 'Europæisk hvideg (restparti), MDF og linoleum (restparti)' },
       { label: 'Samlinger', value: 'Dyvler, domino samt not og fals i bakkerne' },
       { label: 'Overflade', value: 'Bivoks' },
-      { label: 'Tidsforbrug', value: '8 dage' },
+      { label: 'Tidsforbrug', value: '9 dage' },
       { label: 'Materialepris', value: '854,61 kr.' },
     ],
   },
@@ -184,6 +184,6 @@ export const PROJECT = {
   credits: {
     heading: 'Bag projektet',
     mediaId: 'limning-thumbs',
-    text: 'Sofabordet er bygget af Christopher og Jonas på 8 dage under projektet 3xR – med fokus på enkelt snedkerhåndværk og brug af restpartier i både eg og linoleum.',
+    text: 'Sofabordet er bygget af Christopher og Jonas på 9 dage under projektet 3xR – med fokus på enkelt snedkerhåndværk og brug af restpartier i både eg og linoleum.',
   },
 };
