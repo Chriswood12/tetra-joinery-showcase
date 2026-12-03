@@ -123,13 +123,6 @@ export const MEDIA = [
     caption: 'Linoleum hentes på lageret',
   },
   {
-    id: 'lager-2',
-    type: 'image',
-    src: './media/billeder/07-linoleum-fra-lageret-2.jpg',
-    alt: 'På vej gennem værkstedet med linoleumsrullen',
-    caption: 'På vej med rullen',
-  },
-  {
     id: 'linoleumsplader',
     type: 'image',
     src: './media/billeder/05-linoleumsplader.jpg',
