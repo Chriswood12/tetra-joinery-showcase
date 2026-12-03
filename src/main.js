@@ -3,6 +3,7 @@ import './styles/main.css';
 import { PROJECT } from './data/project.js';
 import { MEDIA } from './data/media.js';
 import { createLightbox } from './components/lightbox.js';
+import { initQrCode } from './components/qrCode.js';
 
 const app = document.querySelector('#app');
 
@@ -193,6 +194,15 @@ function renderApp() {
             <a href="#projektet" class="quiet-link">
               Se projektet <span aria-hidden="true">&#8595;</span>
             </a>
+
+            <button type="button" id="hero-qr-card" class="hero-qr-card" aria-label="Vis stor QR-kode til telefon">
+              <span id="hero-qr-svg" class="hero-qr-box" aria-hidden="true"></span>
+              <span class="hero-qr-copy">
+                <span class="hero-qr-label">Kig med på telefonen</span>
+                <span class="hero-qr-hint">Scan QR-koden · klik for stor visning</span>
+                <span id="hero-qr-url" class="hero-qr-url"></span>
+              </span>
+            </button>
           </div>
 
           <figure class="hero-media">
@@ -596,6 +606,9 @@ function initNavScrollState() {
 }
 
 renderApp();
+const qrUrl =
+  PROJECT.liveUrl || (window.location.origin + window.location.pathname).replace(/index\.html$/, '');
+initQrCode(document.querySelector('#hero-qr-card'), qrUrl);
 const lightbox = createLightbox();
 initInteractions(lightbox);
 initLazyTableModel();

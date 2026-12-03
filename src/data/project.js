@@ -16,6 +16,8 @@ export const PROJECT = {
   subtitle: 'Eg og linoleum · fire udtræksbakker',
   maker: 'Christopher & Jonas',
   year: '2026',
+  // Valgfri fast adresse til QR-koden (lad stå tom for automatisk at bruge sidens egen URL)
+  liveUrl: '',
   inspiration: {
     designer: 'Bernard Vuarnesson',
     brand: 'Sculptures Jeux',
