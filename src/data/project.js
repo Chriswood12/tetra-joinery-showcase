@@ -35,13 +35,13 @@ export const PROJECT = {
     heading: 'Om projektet',
     paragraphs: [
       'Et lavt, kvadratisk sofabord, hvor fire bakker gemmer sig under bordpladen og kan trækkes ud til hver sin side.',
-      'Projektet 3xR står for Reduce, Reuse, Recycle – blandt andet er linoleummen et restparti, og vi har bygget bordet i massiv europæisk hvideg behandlet med bivoks. Udgangspunktet er Bernard Vuarnessons klassiske konstruktion for Sculptures Jeux, fortolket med vores egne materialer og samlinger.',
+      'Projektet 3xR står for Reduce, Reuse, Recycle – både den europæiske hvideg og linoleummen er restpartier, og overfladen er behandlet med bivoks. Udgangspunktet er Bernard Vuarnessons klassiske konstruktion for Sculptures Jeux, fortolket med vores egne materialer og samlinger.',
     ],
     facts: [
       { label: 'Projekt', value: '3xR — Reduce, Reuse, Recycle' },
       { label: 'Udført af', value: 'Christopher & Jonas' },
       { label: 'Mål', value: '585 × 585 × 310 mm' },
-      { label: 'Materialer', value: 'Europæisk hvideg, MDF og linoleum' },
+      { label: 'Materialer', value: 'Europæisk hvideg (restparti), MDF og linoleum (restparti)' },
       { label: 'Samlinger', value: 'Dyvler, domino samt not og fals i bakkerne' },
       { label: 'Overflade', value: 'Bivoks' },
       { label: 'Tidsforbrug', value: '8 dage' },
@@ -115,7 +115,7 @@ export const PROJECT = {
     ],
     groups: [
       {
-        title: 'Eg',
+        title: 'Eg (restparti)',
         subtotalLabel: 'Eg i alt',
         subtotal: '428,00 kr.',
         rows: [
@@ -184,6 +184,6 @@ export const PROJECT = {
   credits: {
     heading: 'Bag projektet',
     mediaId: 'limning-thumbs',
-    text: 'Sofabordet er bygget af Christopher og Jonas på 8 dage under projektet 3xR – med fokus på enkelt snedkerhåndværk, holdbare materialer og brug af restparti-linoleum.',
+    text: 'Sofabordet er bygget af Christopher og Jonas på 8 dage under projektet 3xR – med fokus på enkelt snedkerhåndværk og brug af restpartier i både eg og linoleum.',
   },
 };
