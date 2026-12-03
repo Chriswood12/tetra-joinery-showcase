@@ -1,6 +1,6 @@
-# Tetra — Sofabord i eg og linoleum
+# Sofabord i eg og linoleum
 
-Præsentationsside til snedkerprojektet **Tetra** af Christopher Wood — inspireret af Bernard Vuarnessons sofabord for [Sculptures Jeux](https://sculpturesjeux.com/en/product/catalogue/tetra/).
+Præsentationsside til snedkerprojekt af Christopher Wood — inspireret af Bernard Vuarnessons sofabord for [Sculptures Jeux](https://sculpturesjeux.com/en/product/catalogue/tetra/).
 
 ## Kør lokalt
 
@@ -24,7 +24,8 @@ npm run build
 
 ## Ret tekster, fakta og billedtekster
 
-- **Tekster og fakta**: Rediger [`src/data/project.js`](./src/data/project.js). Alle værdier i `[kantede parenteser]` er pladsholdere (mål, samlinger, overflade, tidsforbrug, skole), som vises med stiplede linjer på siden, indtil de bliver udfyldt.
+- **Tekster, fakta og prisoversigt**: Rediger [`src/data/project.js`](./src/data/project.js). Alle værdier i `[kantede parenteser]` er pladsholdere (mål, samlinger, overflade, tidsforbrug, skole), som vises med stiplede linjer på siden, indtil de bliver udfyldt.
+- **3D-modellens udtræk**: Juster `MAX_EXT` i [`src/components/tableModel.js`](./src/components/tableModel.js), hvis bakkerne trækker længere eller kortere ud på dit bord.
 - **Billed- og videotekster i galleriet**: Rediger [`src/data/media.js`](./src/data/media.js).
 
 ## Publicering på Vercel

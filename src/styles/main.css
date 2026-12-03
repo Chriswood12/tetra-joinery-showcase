@@ -1,6 +1,6 @@
 /* ==========================================================================
-   TETRA — Præsentationsside
-   Roligt udstillingslayout med god plads til billeder, video og tekst
+   Sofabord — Præsentationsside
+   Roligt udstillingslayout med god plads til billeder, 3D-model, pris og video
    ========================================================================== */
 
 *,
@@ -200,12 +200,13 @@ a {
 
 .site-nav {
   margin-inline: auto;
+  min-width: 0;
 }
 
 .nav-links {
   display: flex;
   align-items: center;
-  gap: clamp(1rem, 2.5vw, 2.25rem);
+  gap: clamp(0.85rem, 2vw, 2rem);
   list-style: none;
   margin: 0;
   padding: 0;
@@ -403,7 +404,119 @@ a {
 }
 
 /* ==========================================================================
-   02 · Processen
+   02 · Interaktiv 3D-model
+   ========================================================================== */
+.model-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: clamp(1.75rem, 4vw, 3.25rem);
+  align-items: start;
+}
+
+.model-stage {
+  min-width: 0;
+}
+
+.model-canvas {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background-color: var(--surface-paper);
+  border: 1px solid var(--rule-light-strong);
+  cursor: grab;
+  overflow: hidden;
+  position: relative;
+}
+
+.model-canvas canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.model-fallback {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  text-align: center;
+  color: var(--ink-muted);
+}
+
+.model-hint {
+  margin: 0.7rem 0 0;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
+  letter-spacing: 0.04em;
+}
+
+.model-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background-color: var(--surface-paper);
+  border: 1px solid var(--rule-light);
+}
+
+.control-block {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.control-label-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.control-label {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.control-value {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-primary);
+}
+
+.model-slider {
+  width: 100%;
+  accent-color: var(--accent-oak);
+  cursor: pointer;
+}
+
+.control-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tray-btn-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.model-footnote {
+  margin: 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--rule-light);
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
+}
+
+/* ==========================================================================
+   03 · Processen
    ========================================================================== */
 .chapters-list {
   display: flex;
@@ -460,7 +573,7 @@ a {
 }
 
 /* ==========================================================================
-   03 · Det færdige bord
+   04 · Det færdige bord
    ========================================================================== */
 .finished-grid {
   display: grid;
@@ -500,7 +613,151 @@ a {
 }
 
 /* ==========================================================================
-   04 · Bag projektet
+   05 · Materialer og pris
+   ========================================================================== */
+.price-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2.5vw, 1.75rem);
+  margin-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.price-summary-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1.25rem 1.4rem;
+  background-color: var(--surface-paper);
+  border: 1px solid var(--rule-light);
+}
+
+.price-summary-card--total {
+  background-color: var(--surface-elevated);
+  border-color: var(--rule-light-strong);
+}
+
+.price-summary-label {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.price-summary-value {
+  font-family: var(--font-serif);
+  font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+  font-weight: 400;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.price-summary-card--total .price-summary-value {
+  font-weight: 500;
+}
+
+.price-table-wrap {
+  width: 100%;
+}
+
+.price-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: var(--text-sm);
+}
+
+.price-table-caption {
+  caption-side: top;
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 0.85rem;
+}
+
+.price-table thead th {
+  padding: 0.75rem 0.75rem 0.75rem 0;
+  border-top: 1px solid var(--rule-light-strong);
+  border-bottom: 1px solid var(--rule-light-strong);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  vertical-align: bottom;
+}
+
+.price-table thead th.price-col {
+  padding-right: 0;
+  text-align: right;
+}
+
+.price-group-row th {
+  padding: 1.4rem 0 0.5rem;
+  border-bottom: 1px solid var(--rule-light);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-oak);
+}
+
+.price-data-row td {
+  padding: 0.85rem 0.75rem 0.85rem 0;
+  border-bottom: 1px solid var(--rule-light);
+  color: var(--ink-secondary);
+  vertical-align: top;
+}
+
+.price-data-row .price-part {
+  color: var(--ink-primary);
+  font-weight: 500;
+}
+
+.price-data-row .price-cut {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.price-cell {
+  padding-right: 0 !important;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  color: var(--ink-primary) !important;
+}
+
+.price-subtotal-row td {
+  padding: 0.85rem 0;
+  border-top: 1px solid var(--rule-light-strong);
+  border-bottom: 1px solid var(--rule-light);
+}
+
+.price-subtotal-label {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--text-lg);
+  color: var(--ink-secondary);
+}
+
+.price-total-row td {
+  padding: 1.15rem 0;
+  border-top: 2px solid var(--ink-primary);
+  border-bottom: 1px solid var(--rule-light-strong);
+  font-family: var(--font-serif);
+  font-size: var(--text-xl);
+  font-weight: 500;
+  color: var(--ink-primary);
+}
+
+/* ==========================================================================
+   06 · Bag projektet
    ========================================================================== */
 .maker-grid {
   display: grid;
@@ -523,7 +780,7 @@ a {
 }
 
 /* ==========================================================================
-   05 · Galleri
+   07 · Galleri
    ========================================================================== */
 .gallery-head {
   display: flex;
@@ -808,6 +1065,7 @@ a {
 @media (max-width: 900px) {
   .hero-grid,
   .about-grid,
+  .model-layout,
   .chapter-row,
   .maker-grid {
     grid-template-columns: 1fr;
@@ -842,9 +1100,104 @@ a {
     padding-top: 0.35rem;
     border-top: 1px solid var(--rule-light);
   }
+
+  .price-summary {
+    grid-template-columns: 1fr;
+  }
+
+  /* Kort-visning for pristabel på mobil */
+  .price-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  .price-table,
+  .price-table tbody,
+  .price-table tfoot,
+  .price-table tr,
+  .price-table th,
+  .price-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .price-group-row th {
+    padding: 1.25rem 0 0.5rem;
+  }
+
+  .price-data-row {
+    padding: 0.9rem 1rem;
+    margin-bottom: 0.75rem;
+    background-color: var(--surface-paper);
+    border: 1px solid var(--rule-light);
+  }
+
+  .price-data-row td {
+    padding: 0.35rem 0;
+    border-bottom: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    text-align: right;
+  }
+
+  .price-data-row td::before {
+    content: attr(data-label);
+    font-family: var(--font-mono);
+    font-size: var(--text-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--ink-muted);
+    text-align: left;
+    flex-shrink: 0;
+  }
+
+  .price-data-row .price-cut {
+    white-space: normal;
+  }
+
+  .price-subtotal-row,
+  .price-total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+  }
+
+  .price-subtotal-row td,
+  .price-total-row td {
+    width: auto;
+    border: 0;
+    padding: 0;
+  }
+
+  .price-subtotal-row {
+    padding: 0.85rem 0;
+    border-top: 1px solid var(--rule-light-strong);
+    border-bottom: 1px solid var(--rule-light);
+    margin-bottom: 0.5rem;
+  }
+
+  .price-total-row {
+    padding: 1rem 0;
+    border-top: 2px solid var(--ink-primary);
+    border-bottom: 1px solid var(--rule-light-strong);
+  }
 }
 
 @media (max-width: 600px) {
+  .model-canvas {
+    aspect-ratio: 1 / 1;
+  }
+
   .finished-grid {
     grid-template-columns: 1fr;
   }

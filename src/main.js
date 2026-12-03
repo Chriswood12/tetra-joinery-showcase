@@ -41,6 +41,89 @@ function findGalleryIndexBySrc(src) {
   return ALL_GALLERY_ITEMS.findIndex((item) => item.src === src);
 }
 
+function renderPriceSection() {
+  const { prices } = PROJECT;
+  const cols = prices.columns;
+
+  return `
+    <section id="pris" class="section section--bordered">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">05</span>
+          <h2 class="section-heading">${escapeHtml(prices.heading)}</h2>
+          <p class="section-intro">${escapeHtml(prices.intro)}</p>
+        </div>
+
+        <div class="price-summary reveal">
+          ${prices.groups
+            .map(
+              (group) => `
+            <div class="price-summary-card">
+              <span class="price-summary-label">${escapeHtml(group.title)}</span>
+              <span class="price-summary-value">${escapeHtml(group.subtotal)}</span>
+            </div>
+          `
+            )
+            .join('')}
+          <div class="price-summary-card price-summary-card--total">
+            <span class="price-summary-label">I alt</span>
+            <span class="price-summary-value">${escapeHtml(prices.total)}</span>
+          </div>
+        </div>
+
+        <div class="price-table-wrap reveal">
+          <table class="price-table">
+            <caption class="price-table-caption">Opdateret prisoversigt</caption>
+            <thead>
+              <tr>
+                <th scope="col">${escapeHtml(cols[0])}</th>
+                <th scope="col">${escapeHtml(cols[1])}</th>
+                <th scope="col">${escapeHtml(cols[2])}</th>
+                <th scope="col">${escapeHtml(cols[3])}</th>
+                <th scope="col" class="price-col">${escapeHtml(cols[4])}</th>
+              </tr>
+            </thead>
+            ${prices.groups
+              .map(
+                (group) => `
+              <tbody>
+                <tr class="price-group-row">
+                  <th colspan="5" scope="colgroup">${escapeHtml(group.title)}</th>
+                </tr>
+                ${group.rows
+                  .map(
+                    (row) => `
+                  <tr class="price-data-row">
+                    <td data-label="${escapeHtml(cols[0])}" class="price-part">${escapeHtml(row.part)}</td>
+                    <td data-label="${escapeHtml(cols[1])}" class="price-cut">${escapeHtml(row.cut)}</td>
+                    <td data-label="${escapeHtml(cols[2])}">${escapeHtml(row.material)}</td>
+                    <td data-label="${escapeHtml(cols[3])}">${escapeHtml(row.qty)}</td>
+                    <td data-label="${escapeHtml(cols[4])}" class="price-cell">${escapeHtml(row.price)}</td>
+                  </tr>
+                `
+                  )
+                  .join('')}
+                <tr class="price-subtotal-row">
+                  <td colspan="4" class="price-subtotal-label">${escapeHtml(group.subtotalLabel)}</td>
+                  <td class="price-cell">${escapeHtml(group.subtotal)}</td>
+                </tr>
+              </tbody>
+            `
+              )
+              .join('')}
+            <tfoot>
+              <tr class="price-total-row">
+                <td colspan="4" class="price-total-label">${escapeHtml(prices.totalLabel)}</td>
+                <td class="price-cell">${escapeHtml(prices.total)}</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </div>
+    </section>
+  `;
+}
+
 function renderApp() {
   const heroSrc = PROJECT.hero.image.src || PROJECT.hero.image.fallbackSrc;
   const heroAlt = PROJECT.hero.image.alt;
@@ -60,8 +143,10 @@ function renderApp() {
         <nav class="site-nav" aria-label="Hovednavigation">
           <ul class="nav-links">
             <li><a href="#projektet">Projektet</a></li>
+            <li><a href="#modellen">Modellen</a></li>
             <li><a href="#processen">Processen</a></li>
             <li><a href="#resultatet">Resultatet</a></li>
+            <li><a href="#pris">Pris</a></li>
             <li><a href="#galleri">Galleri</a></li>
           </ul>
         </nav>
@@ -139,11 +224,24 @@ function renderApp() {
         </div>
       </section>
 
-      <!-- 02 PROCESSEN -->
-      <section id="processen" class="section section--bordered">
+      <!-- 02 INTERAKTIV MODEL -->
+      <section id="modellen" class="section section--bordered">
         <div class="container">
           <div class="section-head reveal">
             <span class="section-label">02</span>
+            <h2 class="section-heading">${escapeHtml(PROJECT.model.heading)}</h2>
+            <p class="section-intro">${escapeHtml(PROJECT.model.intro)}</p>
+          </div>
+
+          <div id="model-root" class="reveal"></div>
+        </div>
+      </section>
+
+      <!-- 03 PROCESSEN -->
+      <section id="processen" class="section section--bordered">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-label">03</span>
             <h2 class="section-heading">${escapeHtml(PROJECT.process.heading)}</h2>
             <p class="section-intro">${escapeHtml(PROJECT.process.intro)}</p>
           </div>
@@ -180,11 +278,11 @@ function renderApp() {
         </div>
       </section>
 
-      <!-- 03 RESULTATET -->
+      <!-- 04 RESULTATET -->
       <section id="resultatet" class="section section--bordered">
         <div class="container">
           <div class="section-head reveal">
-            <span class="section-label">03</span>
+            <span class="section-label">04</span>
             <h2 class="section-heading">${escapeHtml(PROJECT.finished.heading)}</h2>
             <p class="section-intro">${escapeHtml(PROJECT.finished.text)}</p>
           </div>
@@ -226,11 +324,14 @@ function renderApp() {
         </div>
       </section>
 
-      <!-- 04 BAG PROJEKTET -->
+      <!-- 05 MATERIALER OG PRIS -->
+      ${renderPriceSection()}
+
+      <!-- 06 BAG PROJEKTET -->
       <section id="bag-projektet" class="section section--bordered">
         <div class="container">
           <div class="section-head reveal">
-            <span class="section-label">04</span>
+            <span class="section-label">06</span>
             <h2 class="section-heading">${escapeHtml(PROJECT.credits.heading)}</h2>
           </div>
 
@@ -256,12 +357,12 @@ function renderApp() {
         </div>
       </section>
 
-      <!-- 05 GALLERI -->
-      <section id="galleri" class="section">
+      <!-- 07 GALLERI -->
+      <section id="galleri" class="section section--bordered">
         <div class="container">
           <div class="gallery-head reveal">
             <div>
-              <span class="section-label">05</span>
+              <span class="section-label">07</span>
               <h2 class="section-heading">Galleri</h2>
             </div>
 
@@ -328,7 +429,7 @@ function renderApp() {
       <div class="container footer-inner">
         <p>${escapeHtml(PROJECT.title)} · ${escapeHtml(PROJECT.maker)} · ${todo(PROJECT.school)} · ${escapeHtml(PROJECT.year)}</p>
         <p>
-          Inspireret af Tetra af ${escapeHtml(PROJECT.inspiration.designer)} ·
+          Inspireret af ${escapeHtml(PROJECT.inspiration.designer)} ·
           <a
             href="${escapeHtml(PROJECT.inspiration.url)}"
             target="_blank"
@@ -341,7 +442,6 @@ function renderApp() {
 }
 
 function initInteractions(lightbox) {
-  // Slideshow i fuld skærm
   const slideshowBtn = document.querySelector('#slideshow-trigger');
   if (slideshowBtn) {
     slideshowBtn.addEventListener('click', () => {
@@ -358,7 +458,6 @@ function initInteractions(lightbox) {
     });
   }
 
-  // Enkeltbilleder på forsiden (hero, processen, resultatet, bag projektet)
   document.querySelectorAll('[data-open-src]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const src = btn.dataset.openSrc;
@@ -382,8 +481,7 @@ function initInteractions(lightbox) {
     });
   });
 
-  // Gallerifilter & klik på gallerikort (træder kun gennem synlige elementer)
-  const filterButtons = document.querySelectorAll('.filter-btn');
+  const filterButtons = document.querySelectorAll('.filter-btn[data-filter]');
   const galleryTiles = Array.from(document.querySelectorAll('.gallery-item'));
 
   filterButtons.forEach((btn) => {
@@ -410,6 +508,34 @@ function initInteractions(lightbox) {
       lightbox.open(visibleItems, Math.max(0, visibleIndex), tile);
     });
   });
+}
+
+function initLazyTableModel() {
+  const el = document.querySelector('#model-root');
+  if (!el) return;
+
+  let mounted = false;
+  const load = () => {
+    if (mounted) return;
+    mounted = true;
+    import('./components/tableModel.js').then((m) => m.mountTableModel(el));
+  };
+
+  if (!('IntersectionObserver' in window)) {
+    load();
+    return;
+  }
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      if (entries.some((entry) => entry.isIntersecting)) {
+        observer.disconnect();
+        load();
+      }
+    },
+    { rootMargin: '300px 0px' }
+  );
+  observer.observe(el);
 }
 
 function initScrollReveal() {
@@ -450,5 +576,6 @@ function initNavScrollState() {
 renderApp();
 const lightbox = createLightbox();
 initInteractions(lightbox);
+initLazyTableModel();
 initScrollReveal();
 initNavScrollState();
