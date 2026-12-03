@@ -1,0 +1,111 @@
+/**
+ * Gallerimedier — alle billeder og videoer fra værkstedet.
+ * Rediger alt-tekst og billedtekster her efter behov.
+ */
+export const MEDIA = [
+  {
+    id: 'emner',
+    type: 'image',
+    src: './media/billeder/01-emner-og-samlinger.jpg',
+    alt: 'To rammeemner i eg med fræsede huller og profiler til samlingerne',
+    caption: 'Rammeemner i eg med fræsede huller til samlingerne',
+  },
+  {
+    id: 'limning',
+    type: 'image',
+    src: './media/billeder/02-limning-af-stel.jpg',
+    alt: 'Stellet til sofabordet spændt op i fire røde tvinger under limning',
+    caption: 'Stellet limes op i tvinger',
+  },
+  {
+    id: 'limning-thumbs',
+    type: 'image',
+    src: './media/billeder/03-limning-thumbs-up.jpg',
+    alt: 'Christopher Wood ved siden af stellet i tvinger på værkstedet',
+    caption: 'Stellet i tvinger – og en tilfreds snedker',
+  },
+  {
+    id: 'proevesamling',
+    type: 'image',
+    src: './media/billeder/04-proevesamling.jpg',
+    alt: 'Stellet prøvesamlet med bordplade og bakkerammer trukket ud til to sider',
+    caption: 'Bordplade og bakkerammer prøvesamlet',
+  },
+  {
+    id: 'linoleumsplader',
+    type: 'image',
+    src: './media/billeder/05-linoleumsplader.jpg',
+    alt: 'Bordrammen og toppen med udskårne linoleumsplader lagt ovenpå',
+    caption: 'Linoleumspladerne til de fire bakker',
+  },
+  {
+    id: 'lager-1',
+    type: 'image',
+    src: './media/billeder/06-linoleum-fra-lageret.jpg',
+    alt: 'Christopher Wood bærer en rulle linoleum på skulderen på lageret',
+    caption: 'Linoleum hentes på lageret',
+  },
+  {
+    id: 'lager-2',
+    type: 'image',
+    src: './media/billeder/07-linoleum-fra-lageret-2.jpg',
+    alt: 'Christopher Wood på vej med rullen af linoleum gennem værkstedet',
+    caption: 'På vej med rullen',
+  },
+  {
+    id: 'bakker',
+    type: 'image',
+    src: './media/billeder/08-fire-bakker.jpg',
+    alt: 'Fire stablede bakker med rammer i eg og okkergule felter i linoleum',
+    caption: 'De fire bakker med rammer i eg og felter i linoleum',
+  },
+  {
+    id: 'overflade',
+    type: 'image',
+    src: './media/billeder/09-overfladebehandling.jpg',
+    alt: 'Hænder i blå handsker overfladebehandler listerne i eg på værkstedsbordet',
+    caption: 'Overfladebehandling af listerne',
+  },
+  {
+    id: 'video-03',
+    type: 'video',
+    src: './media/video/video-03.mp4',
+    alt: 'Video 1 fra værkstedet',
+    caption: 'Fra værkstedet · video 1',
+  },
+  {
+    id: 'video-04',
+    type: 'video',
+    src: './media/video/video-04.mp4',
+    alt: 'Video 2 fra værkstedet',
+    caption: 'Fra værkstedet · video 2',
+  },
+  {
+    id: 'video-05',
+    type: 'video',
+    src: './media/video/video-05.mp4',
+    alt: 'Video 3 fra værkstedet',
+    caption: 'Fra værkstedet · video 3',
+  },
+  {
+    id: 'video-06',
+    type: 'video',
+    src: './media/video/video-06.mp4',
+    alt: 'Video 4 fra værkstedet',
+    caption: 'Fra værkstedet · video 4',
+  },
+  {
+    id: 'video-07',
+    type: 'video',
+    src: './media/video/video-07.mp4',
+    alt: 'Video 5 fra værkstedet',
+    caption: 'Fra værkstedet · video 5',
+  },
+  {
+    id: 'video-08',
+    type: 'video',
+    src: './media/video/video-08.mp4',
+    alt: 'Video 6 fra værkstedet',
+    caption: 'Fra værkstedet · video 6',
+  },
+];
