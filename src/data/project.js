@@ -18,11 +18,6 @@ export const PROJECT = {
   year: '2026',
   // Valgfri fast adresse til QR-koden (lad stå tom for automatisk at bruge sidens egen URL)
   liveUrl: '',
-  inspiration: {
-    designer: 'Bernard Vuarnesson',
-    brand: 'Sculptures Jeux',
-    url: 'https://sculpturesjeux.com/en/product/catalogue/tetra/',
-  },
   hero: {
     eyebrow: '3xR · 2026',
     lead: 'Et kvadratisk sofabord på 585 × 585 × 310 mm i europæisk hvideg med fire bakker i linoleum, bygget under projektet 3xR.',
@@ -37,7 +32,7 @@ export const PROJECT = {
     heading: 'Om projektet',
     paragraphs: [
       'Et lavt, kvadratisk sofabord, hvor fire bakker gemmer sig under bordpladen og kan trækkes ud til hver sin side.',
-      'Projektet 3xR står for Reduce, Reuse, Recycle – både den europæiske hvideg og linoleummen er restpartier, og overfladen er behandlet med bivoks. Udgangspunktet er Bernard Vuarnessons klassiske konstruktion for Sculptures Jeux, fortolket med vores egne materialer og samlinger.',
+      'Projektet 3xR står for Reduce, Reuse, Recycle – både den europæiske hvideg og linoleummen er restpartier, og overfladen er behandlet med bivoks.',
     ],
     facts: [
       { label: 'Projekt', value: '3xR — Reduce, Reuse, Recycle' },

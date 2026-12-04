@@ -230,16 +230,6 @@ function renderApp() {
           <div class="about-grid reveal">
             <div class="about-prose">
               ${PROJECT.about.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('')}
-              <p class="inspiration-line">
-                Inspiration:
-                <a
-                  href="${escapeHtml(PROJECT.inspiration.url)}"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  ${escapeHtml(PROJECT.inspiration.designer)} · ${escapeHtml(PROJECT.inspiration.brand)} &#8599;
-                </a>
-              </p>
             </div>
 
             <dl class="facts-list">
@@ -460,14 +450,6 @@ function renderApp() {
     <footer class="site-footer">
       <div class="container footer-inner">
         <p>${escapeHtml(PROJECT.title)} · ${escapeHtml(PROJECT.projectName)} · ${escapeHtml(PROJECT.maker)} · ${escapeHtml(PROJECT.year)}</p>
-        <p>
-          Inspireret af ${escapeHtml(PROJECT.inspiration.designer)} ·
-          <a
-            href="${escapeHtml(PROJECT.inspiration.url)}"
-            target="_blank"
-            rel="noopener noreferrer"
-          >${escapeHtml(PROJECT.inspiration.brand)}</a>
-        </p>
       </div>
     </footer>
   `;

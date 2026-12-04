@@ -1,6 +1,6 @@
 # Sofabord i eg og linoleum
 
-Præsentationsside til projekt **3xR** (Reduce, Reuse, Recycle) af Christopher og Jonas — inspireret af Bernard Vuarnessons sofabord for [Sculptures Jeux](https://sculpturesjeux.com/en/product/catalogue/tetra/).
+Præsentationsside til projekt **3xR** (Reduce, Reuse, Recycle) af Christopher og Jonas — et kvadratisk sofabord i europæisk hvideg og linoleum med fire udtræksbakker.
 
 ## Kør lokalt
 

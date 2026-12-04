@@ -420,20 +420,6 @@ a {
   color: var(--ink-secondary);
 }
 
-.inspiration-line {
-  margin-top: 2rem;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--rule-light);
-  font-size: var(--text-sm) !important;
-  color: var(--ink-muted) !important;
-}
-
-.inspiration-line a {
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  color: var(--ink-primary);
-}
-
 .facts-list {
   margin: 0;
   border-top: 1px solid var(--rule-light-strong);
